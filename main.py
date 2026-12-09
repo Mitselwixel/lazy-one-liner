@@ -1,3 +1,5 @@
+"""Write the one-line lazy joke to the make.fun output file."""
+
 import os
 
 
